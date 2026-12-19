@@ -34,3 +34,18 @@ dataset/
 # OS
 .DS_Store
 Thumbs.db
+
+# Deepfake Detector generated files
+outputs/
+frames/
+cropped_faces/
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# MediaPipe models
+*.tflite
